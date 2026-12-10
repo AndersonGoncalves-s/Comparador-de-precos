@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" role="img" aria-labelledby="t">
+  <title id="t">Ilustração de um supermercado fictício</title>
+  <defs>
+    <clipPath id="toldo"><rect x="60" y="124" width="320" height="44"/></clipPath>
+  </defs>
+
+  <!-- Sol e nuvem -->
+  <circle cx="392" cy="46" r="26" fill="#fde68a"/>
+  <g fill="#fff" opacity="0.85">
+    <circle cx="70" cy="40" r="12"/><circle cx="86" cy="34" r="15"/><circle cx="104" cy="41" r="11"/>
+    <rect x="58" y="40" width="56" height="12" rx="6"/>
+  </g>
+
+  <!-- Calçada -->
+  <rect x="0" y="250" width="440" height="30" rx="4" fill="#fcd9b6"/>
+  <rect x="0" y="250" width="440" height="5" fill="#f5b98a"/>
+
+  <!-- Prédio -->
+  <rect x="50" y="56" width="340" height="22" rx="5" fill="#7c2d12"/>
+  <rect x="60" y="72" width="320" height="178" fill="#fff7ed"/>
+
+  <!-- Letreiro -->
+  <rect x="120" y="82" width="200" height="38" rx="9" fill="#9f1239"/>
+  <text x="220" y="108" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="800" letter-spacing="3" fill="#fff">MERCADO</text>
+  <circle cx="134" cy="101" r="4" fill="#fde68a"/><circle cx="306" cy="101" r="4" fill="#fde68a"/>
+
+  <!-- Toldo listrado -->
+  <g clip-path="url(#toldo)">
+    <g fill="#ea580c">
+      <rect x="60" y="124" width="32" height="30"/><rect x="124" y="124" width="32" height="30"/>
+      <rect x="188" y="124" width="32" height="30"/><rect x="252" y="124" width="32" height="30"/>
+      <rect x="316" y="124" width="32" height="30"/>
+    </g>
+    <g fill="#fffbf5">
+      <rect x="92" y="124" width="32" height="30"/><rect x="156" y="124" width="32" height="30"/>
+      <rect x="220" y="124" width="32" height="30"/><rect x="284" y="124" width="32" height="30"/>
+      <rect x="348" y="124" width="32" height="30"/>
+    </g>
+    <g fill="#ea580c">
+      <circle cx="76" cy="154" r="16"/><circle cx="140" cy="154" r="16"/><circle cx="204" cy="154" r="16"/>
+      <circle cx="268" cy="154" r="16"/><circle cx="332" cy="154" r="16"/>
+    </g>
+    <g fill="#fffbf5">
+      <circle cx="108" cy="154" r="16"/><circle cx="172" cy="154" r="16"/><circle cx="236" cy="154" r="16"/>
+      <circle cx="300" cy="154" r="16"/><circle cx="364" cy="154" r="16"/>
+    </g>
+  </g>
+
+  <!-- Vitrine esquerda -->
+  <rect x="78" y="180" width="104" height="62" rx="4" fill="#fed7aa" stroke="#7c2d12" stroke-width="4"/>
+  <line x1="80" y1="211" x2="180" y2="211" stroke="#c2410c" stroke-width="3"/>
+  <g fill="#f97316"><circle cx="94" cy="202" r="7"/><circle cx="108" cy="202" r="7"/><circle cx="101" cy="194" r="7"/></g>
+  <g fill="#dc2626"><circle cx="132" cy="202" r="7"/><circle cx="146" cy="202" r="7"/></g>
+  <path d="M158 206 q8 -20 18 -8 q-6 4 -8 10 z" fill="#facc15"/>
+  <g fill="#65a30d"><circle cx="96" cy="232" r="8"/><circle cx="110" cy="233" r="7"/></g>
+  <rect x="126" y="222" width="12" height="18" rx="2" fill="#9f1239"/>
+  <rect x="142" y="222" width="12" height="18" rx="2" fill="#ea580c"/>
+  <rect x="158" y="222" width="12" height="18" rx="2" fill="#9f1239"/>
+
+  <!-- Porta -->
+  <rect x="194" y="176" width="52" height="74" rx="3" fill="#7c2d12"/>
+  <rect x="200" y="182" width="18" height="62" rx="2" fill="#fdba74"/>
+  <rect x="222" y="182" width="18" height="62" rx="2" fill="#fdba74"/>
+  <rect x="212" y="164" width="16" height="10" rx="2" fill="#9f1239"/>
+
+  <!-- Vitrine direita -->
+  <rect x="258" y="180" width="104" height="62" rx="4" fill="#fed7aa" stroke="#7c2d12" stroke-width="4"/>
+  <line x1="260" y1="211" x2="360" y2="211" stroke="#c2410c" stroke-width="3"/>
+  <rect x="270" y="190" width="14" height="20" rx="3" fill="#fff"/>
+  <rect x="288" y="190" width="14" height="20" rx="3" fill="#fff"/>
+  <rect x="270" y="196" width="32" height="5" fill="#2563eb" opacity="0.7"/>
+  <rect x="312" y="186" width="16" height="24" rx="3" fill="#b45309"/>
+  <rect x="332" y="192" width="20" height="18" rx="3" fill="#ea580c"/>
+  <text x="310" y="236" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#9f1239">OFERTAS</text>
+
+  <!-- Vasos -->
+  <g>
+    <rect x="30" y="230" width="22" height="20" rx="3" fill="#c2410c"/>
+    <circle cx="41" cy="222" r="13" fill="#65a30d"/><circle cx="33" cy="214" r="8" fill="#4d7c0f"/>
+  </g>
+  <g>
+    <rect x="388" y="230" width="22" height="20" rx="3" fill="#c2410c"/>
+    <circle cx="399" cy="222" r="13" fill="#65a30d"/><circle cx="407" cy="214" r="8" fill="#4d7c0f"/>
+  </g>
+</svg>

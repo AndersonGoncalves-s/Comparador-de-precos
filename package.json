@@ -1,0 +1,12 @@
+{
+  "name": "comparador-precos",
+  "version": "1.0.0",
+  "description": "Comparador de preços de supermercados em JavaScript puro, sem dependências.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test testes/*.test.js",
+    "start": "python3 -m http.server 8000"
+  },
+  "license": "MIT"
+}
